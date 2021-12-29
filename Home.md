@@ -1,5 +1,5 @@
 # Welcome to the hedgehog-track-system wiki!
-Just a starter page Andy - you will I hope edit a clumsy first attempt
+Just a starter page Andy - you will I hope - edit a clumsy first attempt
 
 Hardware
 
